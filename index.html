@@ -1,0 +1,1662 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- ── SEO Meta Tags ──────────────────────────────────── -->
+  <title>Ayessa C. Egnio — Data Analyst &amp; Information Systems Graduate</title>
+  <meta name="description" content="Hi, I'm Ayessa C. Egnio — a passionate Data Analyst and BS Information Systems graduate specializing in data analysis, visualization, and modern web technologies. Explore my projects and get in touch." />
+  <meta name="author"      content="Ayessa C. Egnio" />
+  <meta name="keywords"    content="Ayessa Egnio, data analyst, information systems, DNSC, portfolio, Davao, data visualization, Power BI, Excel" />
+  <meta name="robots"      content="index, follow" />
+
+  <!-- ── Open Graph / Social Preview ───────────────────── -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:title"       content="Ayessa C. Egnio — Data Analyst &amp; Information Systems Graduate" />
+  <meta property="og:description" content="Hi, I'm Ayessa C. Egnio — a passionate Data Analyst and BS Information Systems graduate specializing in data analysis, visualization, and modern web technologies. Explore my projects and get in touch." />
+  <meta property="og:image"       content="assets/images/profile_avatar.jpg" />
+  <meta property="og:url"         content="http://localhost:8000" />
+
+  <!-- ── Favicon (SVG inline emoji fallback) ───────────── -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+
+  <!-- ── Google Fonts ───────────────────────────────────── -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- ── Bootstrap 5.3 CSS (CDN) ───────────────────────── -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous"
+  />
+
+  <!-- ── Bootstrap Icons (CDN) ─────────────────────────── -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+  />
+
+  <!-- ── Custom Stylesheet ──────────────────────────────── -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════════════════
+     NAVIGATION BAR
+     Glassmorphism sticky navbar with brand, nav links, resume CTA
+     ══════════════════════════════════════════════════════════ -->
+<nav class="navbar navbar-expand-lg fixed-top" id="mainNav" aria-label="Main navigation">
+  <div class="container">
+
+    <!-- Brand / Logo -->
+    <a class="navbar-brand" href="index.php" id="navBrand">
+      My Portfolio
+    </a>
+
+    <!-- Mobile Toggle -->
+    <button
+      class="navbar-toggler border-0"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarContent"
+      aria-controls="navbarContent"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+      id="navToggleBtn"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Nav Links -->
+    <div class="collapse navbar-collapse justify-content-end" id="navbarContent">
+      <ul class="navbar-nav align-items-lg-center gap-lg-1 me-lg-3 py-2 py-lg-0">
+        <li class="nav-item">
+          <a
+            class="nav-link active"
+            href="index.php#hero"
+            id="navHome"
+            aria-current="page"
+          >Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="index.php#about" id="navAbout">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="index.php#projects" id="navProjects">Projects</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="index.php#certificates" id="navCertificates">Certifications</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="index.php#contact" id="navContact">Contact</a>
+        </li>
+      </ul>
+
+      <!-- Resume Download CTA -->
+      <a
+        class="nav-link btn-resume ms-lg-2"
+        href="assets/Ayessa_C_Egnio_Resume.jpg"
+        download="Ayessa_C_Egnio_Resume.jpg"
+        target="_blank"
+        id="navResumeBtn"
+        role="button"
+        aria-label="Download resume"
+      >
+        <i class="bi bi-download me-1"></i> Resume
+      </a>
+    </div><!-- /.navbar-collapse -->
+
+  </div><!-- /.container -->
+</nav>
+<!-- END NAVIGATION -->
+
+<!-- ══════════════════════════════════════════════════════════
+     SECTION 1: HERO
+     ══════════════════════════════════════════════════════════ -->
+<section id="hero" aria-label="Hero introduction">
+
+  <!-- Particle Canvas (JS-driven background dots) -->
+  <canvas id="heroCanvas" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;"></canvas>
+
+  <div class="container position-relative" style="z-index:1;">
+    <div class="row align-items-center min-vh-100 py-5">
+
+      <!-- Left: Text Content -->
+      <div class="col-lg-6 col-xl-5">
+        <span class="hero-eyebrow animate-fadeInUp delay-1">
+          Available for work &mdash; Data Analyst
+        </span>
+
+        <h1 class="hero-title animate-fadeInUp delay-2">
+          Hi, I'm <span class="gradient-text">Ayessa</span><br>
+          Data<br>Analyst
+        </h1>
+
+        <p class="hero-subtitle animate-fadeInUp delay-3">
+          I transform <strong style="color:var(--text-primary);">raw data into meaningful insights</strong> —
+          from data cleaning and analysis to visualization and reporting.
+          BS Information Systems graduate, currently open to new opportunities.
+          <br><br>
+          <span style="font-family:var(--font-code);font-size:0.85rem;color:var(--accent-blue);">&gt;
+            <span
+              id="typingText"
+              data-texts='["Turning data into insights.", "Crafting clear visualizations.", "Analyzing trends & patterns.", "Making data-driven decisions."]'
+            ></span><span style="border-right:2px solid var(--accent-blue);animation:blink 0.8s step-end infinite;">&nbsp;</span>
+          </span>
+        </p>
+
+        <div class="d-flex flex-wrap gap-3 animate-fadeInUp delay-4">
+          <a href="#projects" class="btn-primary-custom" id="heroViewWorkBtn">
+            <i class="bi bi-grid-3x3-gap-fill"></i>
+            View My Work
+          </a>
+          <a href="#contact" class="btn-outline-custom" id="heroContactBtn">
+            <i class="bi bi-send-fill"></i>
+            Get In Touch
+          </a>
+        </div>
+
+      </div><!-- /.col (text) -->
+
+      <!-- Right: Profile Image -->
+      <div class="col-lg-6 col-xl-7 animate-fadeInRight delay-3">
+        <div class="hero-image-wrap">
+          <img
+            src="assets/images/hero_illustration.png"
+            alt="Developer hero illustration — abstract code and geometric shapes"
+            class="hero-img"
+            id="heroIllustration"
+            loading="eager"
+          />
+        </div>
+      </div><!-- /.col (image) -->
+
+    </div><!-- /.row -->
+  </div><!-- /.container -->
+</section>
+<!-- END HERO -->
+
+<style>
+  /* Cursor blink for typing effect */
+  @keyframes blink {
+    0%, 100% { opacity: 1; }
+    50%       { opacity: 0; }
+  }
+</style>
+
+
+<!-- ══════════════════════════════════════════════════════════
+     SECTION 2: ABOUT ME & SKILLS
+     ══════════════════════════════════════════════════════════ -->
+<section id="about" aria-label="About me and skills">
+  <div class="container">
+
+    <!-- Section Header -->
+    <div class="row justify-content-center mb-5">
+      <div class="col-lg-7 text-center">
+        <span class="section-label reveal">// about me</span>
+        <h2 class="section-title reveal">A Bit About Myself</h2>
+        <div class="section-divider mx-auto reveal"></div>
+        <p class="section-desc mx-auto reveal">
+          I'm a BS Information Systems student with a passion for data analytics, system design,
+          and turning complex information into clear, meaningful insights.
+        </p>
+      </div>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- LEFT: Bio + Profile -->
+      <div class="col-lg-5 reveal">
+        <div class="about-card h-100">
+
+          <!-- Profile Photo -->
+          <div class="d-flex align-items-center gap-3 mb-4">
+            <img
+              src="assets/images/profile_avatar.jpg"
+              alt="Ayessa C. Egnio profile photo"
+              id="profilePhoto"
+              style="width:68px;height:68px;border-radius:50%;object-fit:cover;object-position:top;border:2px solid var(--border-accent);box-shadow:var(--accent-glow-blue);"
+              loading="lazy"
+            />
+            <div>
+              <div style="font-weight:700;font-size:1.05rem;color:var(--text-primary);">Ayessa C. Egnio</div>
+              <div style="font-size:0.82rem;color:var(--accent-blue);font-family:var(--font-code);">Data Analyst</div>
+              <div style="font-size:0.78rem;color:var(--text-muted);margin-top:2px;">
+                <i class="bi bi-geo-alt-fill me-1"></i>Prk. 13 Ilang, Davao City
+              </div>
+            </div>
+          </div>
+
+          <p class="about-text">
+            I'm <strong>Ayessa C. Egnio</strong>, a <strong>Data Analyst</strong> and graduate of
+            <strong>Bachelor of Science in Information Systems</strong> at Davao del Norte State College.
+            I have hands-on experience in data analysis, reporting, and visualization gained through my internship.
+          </p>
+          <p class="about-text">
+            I love working with data — from <strong>cleaning and processing datasets</strong> to
+            <strong>building dashboards</strong> and uncovering insights that drive better decisions.
+          </p>
+          <p class="about-text">
+            When I'm not analyzing data, you'll find me <strong>learning new tools</strong>,
+            exploring data science techniques, or improving my visualization and reporting skills.
+          </p>
+
+          <!-- Quick Facts -->
+          <div class="mt-4 pt-3" style="border-top:1px solid var(--border-subtle);">
+            <div class="row g-2">
+                              <div class="col-12 col-sm-6">
+                  <div style="background:var(--fact-bg);border:1px solid var(--border-subtle);border-radius:var(--radius-sm);padding:0.7rem 0.9rem;">
+                    <div style="font-size:0.7rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.8px;font-weight:600;margin-bottom:0.2rem;">
+                      <i class="bi bi-mortarboard-fill me-1"></i>Degree                    </div>
+                    <div style="font-size:0.82rem;color:var(--text-primary);font-weight:500;">BS Information Systems</div>
+                  </div>
+                </div>
+                              <div class="col-12 col-sm-6">
+                  <div style="background:var(--fact-bg);border:1px solid var(--border-subtle);border-radius:var(--radius-sm);padding:0.7rem 0.9rem;">
+                    <div style="font-size:0.7rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.8px;font-weight:600;margin-bottom:0.2rem;">
+                      <i class="bi bi-briefcase-fill me-1"></i>Status                    </div>
+                    <div style="font-size:0.82rem;color:var(--text-primary);font-weight:500;">Open to Work</div>
+                  </div>
+                </div>
+                              <div class="col-12 col-sm-6">
+                  <div style="background:var(--fact-bg);border:1px solid var(--border-subtle);border-radius:var(--radius-sm);padding:0.7rem 0.9rem;">
+                    <div style="font-size:0.7rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.8px;font-weight:600;margin-bottom:0.2rem;">
+                      <i class="bi bi-translate me-1"></i>Languages                    </div>
+                    <div style="font-size:0.82rem;color:var(--text-primary);font-weight:500;">English, Filipino</div>
+                  </div>
+                </div>
+                              <div class="col-12 col-sm-6">
+                  <div style="background:var(--fact-bg);border:1px solid var(--border-subtle);border-radius:var(--radius-sm);padding:0.7rem 0.9rem;">
+                    <div style="font-size:0.7rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.8px;font-weight:600;margin-bottom:0.2rem;">
+                      <i class="bi bi-heart-fill me-1"></i>Interests                    </div>
+                    <div style="font-size:0.82rem;color:var(--text-primary);font-weight:500;">Data, Analytics, Tech</div>
+                  </div>
+                </div>
+                          </div>
+          </div>
+
+        </div><!-- /.about-card -->
+      </div><!-- /.col (bio) -->
+
+
+      <!-- RIGHT: Skills -->
+      <div class="col-lg-7">
+        <div class="about-card h-100 reveal">
+
+          <h3 style="font-size:1.05rem;font-weight:700;color:var(--text-primary);margin-bottom:1.8rem;">
+            My Skills & Tools
+          </h3>
+
+          <!-- Data Analysis Badges -->
+          <div class="mb-4">
+            <div class="skills-category-title">
+              <i class="bi bi-bar-chart-fill text-accent-blue me-1"></i> Data Analysis
+            </div>
+            <div class="d-flex flex-wrap gap-2">
+                              <span class="skill-badge frontend">Microsoft Excel</span>
+                              <span class="skill-badge frontend">Google Sheets</span>
+                              <span class="skill-badge frontend">Data Cleaning</span>
+                              <span class="skill-badge frontend">Data Visualization</span>
+                              <span class="skill-badge frontend">Statistical Analysis</span>
+                              <span class="skill-badge frontend">Pivot Tables</span>
+                              <span class="skill-badge frontend">Dashboards</span>
+                              <span class="skill-badge frontend">Reporting</span>
+                          </div>
+          </div>
+
+          <!-- Database & BI Badges -->
+          <div class="mb-4">
+            <div class="skills-category-title">
+              <i class="bi bi-database-fill text-accent-purple me-1"></i> Database & BI
+            </div>
+            <div class="d-flex flex-wrap gap-2">
+                              <span class="skill-badge backend">MySQL</span>
+                              <span class="skill-badge backend">SQL Queries</span>
+                              <span class="skill-badge backend">Power BI</span>
+                              <span class="skill-badge backend">Tableau</span>
+                              <span class="skill-badge backend">Google Data Studio</span>
+                              <span class="skill-badge backend">Database Design</span>
+                              <span class="skill-badge backend">MySQL Workbench</span>
+                              <span class="skill-badge backend">Spreadsheet Modeling</span>
+                          </div>
+          </div>
+
+          <!-- Tools Badges -->
+          <div class="mb-4">
+            <div class="skills-category-title">
+              <i class="bi bi-tools text-accent-cyan me-1"></i> Tools & Software
+            </div>
+            <div class="d-flex flex-wrap gap-2">
+                              <span class="skill-badge tools">MS Office Suite</span>
+                              <span class="skill-badge tools">Google Workspace</span>
+                              <span class="skill-badge tools">Canva</span>
+                              <span class="skill-badge tools">PHP</span>
+                              <span class="skill-badge tools">HTML &amp; CSS</span>
+                              <span class="skill-badge tools">Git &amp; GitHub</span>
+                              <span class="skill-badge tools">VS Code</span>
+                              <span class="skill-badge tools">XAMPP</span>
+                          </div>
+          </div>
+
+          <!-- Proficiency Progress Bars -->
+          <div class="mt-2 pt-3" style="border-top:1px solid var(--border-subtle);">
+            <div style="font-size:0.82rem;font-weight:600;color:var(--text-muted);margin-bottom:1.2rem;text-transform:uppercase;letter-spacing:1px;">Proficiency Level</div>
+                          <div class="skill-progress-wrap">
+                <div class="skill-progress-label">
+                  <span>Microsoft Excel &amp; Google Sheets</span>
+                  <span>92%</span>
+                </div>
+                <div class="skill-bar">
+                  <div
+                    class="skill-bar-fill"
+                    style="width:92%;"
+                    role="progressbar"
+                    aria-valuenow="92"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-label="Microsoft Excel &amp; Google Sheets proficiency: 92%"
+                  ></div>
+                </div>
+              </div>
+                          <div class="skill-progress-wrap">
+                <div class="skill-progress-label">
+                  <span>Data Analysis &amp; Reporting</span>
+                  <span>88%</span>
+                </div>
+                <div class="skill-bar">
+                  <div
+                    class="skill-bar-fill"
+                    style="width:88%;"
+                    role="progressbar"
+                    aria-valuenow="88"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-label="Data Analysis &amp; Reporting proficiency: 88%"
+                  ></div>
+                </div>
+              </div>
+                          <div class="skill-progress-wrap">
+                <div class="skill-progress-label">
+                  <span>SQL &amp; Database Querying</span>
+                  <span>85%</span>
+                </div>
+                <div class="skill-bar">
+                  <div
+                    class="skill-bar-fill"
+                    style="width:85%;"
+                    role="progressbar"
+                    aria-valuenow="85"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-label="SQL &amp; Database Querying proficiency: 85%"
+                  ></div>
+                </div>
+              </div>
+                          <div class="skill-progress-wrap">
+                <div class="skill-progress-label">
+                  <span>Data Visualization (Power BI)</span>
+                  <span>80%</span>
+                </div>
+                <div class="skill-bar">
+                  <div
+                    class="skill-bar-fill"
+                    style="width:80%;"
+                    role="progressbar"
+                    aria-valuenow="80"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-label="Data Visualization (Power BI) proficiency: 80%"
+                  ></div>
+                </div>
+              </div>
+                          <div class="skill-progress-wrap">
+                <div class="skill-progress-label">
+                  <span>PHP &amp; Web Technologies</span>
+                  <span>75%</span>
+                </div>
+                <div class="skill-bar">
+                  <div
+                    class="skill-bar-fill"
+                    style="width:75%;"
+                    role="progressbar"
+                    aria-valuenow="75"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-label="PHP &amp; Web Technologies proficiency: 75%"
+                  ></div>
+                </div>
+              </div>
+                      </div>
+
+        </div><!-- /.about-card -->
+      </div><!-- /.col (skills) -->
+
+    </div><!-- /.row -->
+  </div><!-- /.container -->
+</section>
+<!-- END ABOUT -->
+
+
+<!-- ══════════════════════════════════════════════════════════
+     SECTION 3: PORTFOLIO / PROJECTS GRID
+     ══════════════════════════════════════════════════════════ -->
+<section id="projects" aria-label="Portfolio projects">
+  <div class="container">
+
+    <!-- Section Header -->
+    <div class="row justify-content-center mb-5">
+      <div class="col-lg-7 text-center">
+        <span class="section-label reveal">// portfolio</span>
+        <h2 class="section-title reveal">Things I've Built</h2>
+        <div class="section-divider mx-auto reveal"></div>
+        <p class="section-desc mx-auto reveal">
+          A selection of academic and research projects completed during my BS Information Systems degree —
+          from system analysis and capstone development to data analytics research, HCI critiques, and
+          IT infrastructure planning.
+        </p>
+      </div>
+    </div>
+
+    <!-- Projects Grid — dynamically rendered via PHP foreach -->
+    <div class="row g-4" id="projectsGrid">
+              <div class="col-md-6 col-lg-4 reveal" id="projectCard-1">
+          <article class="project-card h-100" aria-label="Project: Sirok Dine and Chill: Implementing an Inventory Management System">
+
+            <!-- Project Thumbnail -->
+            <div class="project-img-wrap">
+                              <!-- Real image if available -->
+                <img
+                  src="assets/images/project_sirok.jpg"
+                  alt="Screenshot of Sirok Dine and Chill: Implementing an Inventory Management System"
+                  class="project-img-real"
+                  loading="lazy"
+                />
+                          </div><!-- /.project-img-wrap -->
+
+            <!-- Card Body -->
+            <div class="project-body">
+              <div class="project-number">01 / 09</div>
+
+              <h3 class="project-title">Sirok Dine and Chill: Implementing an Inventory Management System</h3>
+              <p class="project-desc">An automated inventory management system and research study streamlining operational workflows at Sirok Dine and Chill.</p>
+
+              <!-- Technology Badges -->
+              <div class="mb-0">
+                                  <span class="tech-badge blue">
+                    Systems Analysis                  </span>
+                                  <span class="tech-badge orange">
+                    Database Design                  </span>
+                                  <span class="tech-badge purple">
+                    Inventory System                  </span>
+                              </div>
+
+              <!-- Action Buttons -->
+              <div class="project-actions">
+                <a
+                  href="project-detail-1.html"
+                  class="btn-card-primary"
+                  id="viewProject1Btn"
+                  aria-label="View details for Sirok Dine and Chill: Implementing an Inventory Management System"
+                >
+                  <i class="bi bi-eye-fill"></i> View Details
+                </a>
+                <a
+                  href="https://github.com/ayessa"
+                  class="btn-card-outline"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  id="githubProject1Btn"
+                  aria-label="View source code for Sirok Dine and Chill: Implementing an Inventory Management System"
+                  title="View on GitHub"
+                >
+                  <i class="bi bi-github"></i>
+                </a>
+                <a
+                  href="assets/images/project_sirok.jpg"
+                  class="btn-card-outline"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  id="liveProject1Btn"
+                  aria-label="View live demo for Sirok Dine and Chill: Implementing an Inventory Management System"
+                  title="Live Demo"
+                >
+                  <i class="bi bi-box-arrow-up-right"></i>
+                </a>
+              </div>
+
+            </div><!-- /.project-body -->
+          </article>
+        </div><!-- /.col -->
+              <div class="col-md-6 col-lg-4 reveal" id="projectCard-2">
+          <article class="project-card h-100" aria-label="Project: The Impact of Virtual Tools Usage to Work Efficiency among Online Virtual Assistants">
+
+            <!-- Project Thumbnail -->
+            <div class="project-img-wrap">
+                              <!-- Real image if available -->
+                <img
+                  src="assets/images/project_virtual_tools.jpg"
+                  alt="Screenshot of The Impact of Virtual Tools Usage to Work Efficiency among Online Virtual Assistants"
+                  class="project-img-real"
+                  loading="lazy"
+                />
+                          </div><!-- /.project-img-wrap -->
+
+            <!-- Card Body -->
+            <div class="project-body">
+              <div class="project-number">02 / 09</div>
+
+              <h3 class="project-title">The Impact of Virtual Tools Usage to Work Efficiency among Online Virtual Assistants</h3>
+              <p class="project-desc">A quantitative research paper examining the correlation between virtual tools usage and the work efficiency of 200 remote virtual assistants.</p>
+
+              <!-- Technology Badges -->
+              <div class="mb-0">
+                                  <span class="tech-badge cyan">
+                    Data Analysis                  </span>
+                                  <span class="tech-badge purple">
+                    Statistical Modeling                  </span>
+                                  <span class="tech-badge green">
+                    Quantitative Research                  </span>
+                              </div>
+
+              <!-- Action Buttons -->
+              <div class="project-actions">
+                <a
+                  href="project-detail-2.html"
+                  class="btn-card-primary"
+                  id="viewProject2Btn"
+                  aria-label="View details for The Impact of Virtual Tools Usage to Work Efficiency among Online Virtual Assistants"
+                >
+                  <i class="bi bi-eye-fill"></i> View Details
+                </a>
+                <a
+                  href="https://github.com/ayessa"
+                  class="btn-card-outline"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  id="githubProject2Btn"
+                  aria-label="View source code for The Impact of Virtual Tools Usage to Work Efficiency among Online Virtual Assistants"
+                  title="View on GitHub"
+                >
+                  <i class="bi bi-github"></i>
+                </a>
+                <a
+                  href="assets/images/project_virtual_tools.jpg"
+                  class="btn-card-outline"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  id="liveProject2Btn"
+                  aria-label="View live demo for The Impact of Virtual Tools Usage to Work Efficiency among Online Virtual Assistants"
+                  title="Live Demo"
+                >
+                  <i class="bi bi-box-arrow-up-right"></i>
+                </a>
+              </div>
+
+            </div><!-- /.project-body -->
+          </article>
+        </div><!-- /.col -->
+              <div class="col-md-6 col-lg-4 reveal" id="projectCard-3">
+          <article class="project-card h-100" aria-label="Project: IS 213 - IT Infrastructure and Network Technologies Proposal">
+
+            <!-- Project Thumbnail -->
+            <div class="project-img-wrap">
+                              <!-- Real image if available -->
+                <img
+                  src="assets/images/project_network_infra.jpg"
+                  alt="Screenshot of IS 213 - IT Infrastructure and Network Technologies Proposal"
+                  class="project-img-real"
+                  loading="lazy"
+                />
+                          </div><!-- /.project-img-wrap -->
+
+            <!-- Card Body -->
+            <div class="project-body">
+              <div class="project-number">03 / 09</div>
+
+              <h3 class="project-title">IS 213 - IT Infrastructure and Network Technologies Proposal</h3>
+              <p class="project-desc">A comprehensive network topology, hardware selection, and security design proposal for a BPO company in Panabo City.</p>
+
+              <!-- Technology Badges -->
+              <div class="mb-0">
+                                  <span class="tech-badge blue">
+                    Network Design                  </span>
+                                  <span class="tech-badge cyan">
+                    IT Infrastructure                  </span>
+                                  <span class="tech-badge green">
+                    Data Security                  </span>
+                              </div>
+
+              <!-- Action Buttons -->
+              <div class="project-actions">
+                <a
+                  href="project-detail-3.html"
+                  class="btn-card-primary"
+                  id="viewProject3Btn"
+                  aria-label="View details for IS 213 - IT Infrastructure and Network Technologies Proposal"
+                >
+                  <i class="bi bi-eye-fill"></i> View Details
+                </a>
+                <a
+                  href="https://github.com/ayessa"
+                  class="btn-card-outline"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  id="githubProject3Btn"
+                  aria-label="View source code for IS 213 - IT Infrastructure and Network Technologies Proposal"
+                  title="View on GitHub"
+                >
+                  <i class="bi bi-github"></i>
+                </a>
+                <a
+                  href="assets/images/project_network_infra.jpg"
+                  class="btn-card-outline"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  id="liveProject3Btn"
+                  aria-label="View live demo for IS 213 - IT Infrastructure and Network Technologies Proposal"
+                  title="Live Demo"
+                >
+                  <i class="bi bi-box-arrow-up-right"></i>
+                </a>
+              </div>
+
+            </div><!-- /.project-body -->
+          </article>
+        </div><!-- /.col -->
+              <div class="col-md-6 col-lg-4 reveal" id="projectCard-4">
+          <article class="project-card h-100" aria-label="Project: IS 222 - Business Process Management Plan for Zam's Laundry Shop">
+
+            <!-- Project Thumbnail -->
+            <div class="project-img-wrap">
+                              <!-- Real image if available -->
+                <img
+                  src="assets/images/project_laundry_bpm.jpg"
+                  alt="Screenshot of IS 222 - Business Process Management Plan for Zam's Laundry Shop"
+                  class="project-img-real"
+                  loading="lazy"
+                />
+                          </div><!-- /.project-img-wrap -->
+
+            <!-- Card Body -->
+            <div class="project-body">
+              <div class="project-number">04 / 09</div>
+
+              <h3 class="project-title">IS 222 - Business Process Management Plan for Zam's Laundry Shop</h3>
+              <p class="project-desc">A detailed BPM plan mapping operational bottlenecks and outlining process redesign and automation strategies.</p>
+
+              <!-- Technology Badges -->
+              <div class="mb-0">
+                                  <span class="tech-badge blue">
+                    Process Mapping                  </span>
+                                  <span class="tech-badge orange">
+                    BPMN Modeling                  </span>
+                                  <span class="tech-badge purple">
+                    Operations Analysis                  </span>
+                              </div>
+
+              <!-- Action Buttons -->
+              <div class="project-actions">
+                <a
+                  href="project-detail-4.html"
+                  class="btn-card-primary"
+                  id="viewProject4Btn"
+                  aria-label="View details for IS 222 - Business Process Management Plan for Zam's Laundry Shop"
+                >
+                  <i class="bi bi-eye-fill"></i> View Details
+                </a>
+                <a
+                  href="https://github.com/ayessa"
+                  class="btn-card-outline"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  id="githubProject4Btn"
+                  aria-label="View source code for IS 222 - Business Process Management Plan for Zam's Laundry Shop"
+                  title="View on GitHub"
+                >
+                  <i class="bi bi-github"></i>
+                </a>
+                <a
+                  href="assets/images/project_laundry_bpm.jpg"
+                  class="btn-card-outline"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  id="liveProject4Btn"
+                  aria-label="View live demo for IS 222 - Business Process Management Plan for Zam's Laundry Shop"
+                  title="Live Demo"
+                >
+                  <i class="bi bi-box-arrow-up-right"></i>
+                </a>
+              </div>
+
+            </div><!-- /.project-body -->
+          </article>
+        </div><!-- /.col -->
+              <div class="col-md-6 col-lg-4 reveal" id="projectCard-5">
+          <article class="project-card h-100" aria-label="Project: The Assistance Management System for STATION 8 KTV - Panabo">
+
+            <!-- Project Thumbnail -->
+            <div class="project-img-wrap">
+                              <!-- Real image if available -->
+                <img
+                  src="assets/images/project_station8ktv.jpg"
+                  alt="Screenshot of The Assistance Management System for STATION 8 KTV - Panabo"
+                  class="project-img-real"
+                  loading="lazy"
+                />
+                          </div><!-- /.project-img-wrap -->
+
+            <!-- Card Body -->
+            <div class="project-body">
+              <div class="project-number">05 / 09</div>
+
+              <h3 class="project-title">The Assistance Management System for STATION 8 KTV - Panabo</h3>
+              <p class="project-desc">An automated customer assistance management system streamlining service requests and response tracking for Station 8 KTV.</p>
+
+              <!-- Technology Badges -->
+              <div class="mb-0">
+                                  <span class="tech-badge blue">
+                    Systems Analysis                  </span>
+                                  <span class="tech-badge orange">
+                    UI/UX Mockups                  </span>
+                                  <span class="tech-badge purple">
+                    Service Mgmt                  </span>
+                              </div>
+
+              <!-- Action Buttons -->
+              <div class="project-actions">
+                <a
+                  href="project-detail-5.html"
+                  class="btn-card-primary"
+                  id="viewProject5Btn"
+                  aria-label="View details for The Assistance Management System for STATION 8 KTV - Panabo"
+                >
+                  <i class="bi bi-eye-fill"></i> View Details
+                </a>
+                <a
+                  href="https://github.com/ayessa"
+                  class="btn-card-outline"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  id="githubProject5Btn"
+                  aria-label="View source code for The Assistance Management System for STATION 8 KTV - Panabo"
+                  title="View on GitHub"
+                >
+                  <i class="bi bi-github"></i>
+                </a>
+                <a
+                  href="assets/images/project_station8ktv.jpg"
+                  class="btn-card-outline"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  id="liveProject5Btn"
+                  aria-label="View live demo for The Assistance Management System for STATION 8 KTV - Panabo"
+                  title="Live Demo"
+                >
+                  <i class="bi bi-box-arrow-up-right"></i>
+                </a>
+              </div>
+
+            </div><!-- /.project-body -->
+          </article>
+        </div><!-- /.col -->
+              <div class="col-md-6 col-lg-4 reveal" id="projectCard-6">
+          <article class="project-card h-100" aria-label="Project: A Case Study of Financial Fraud Detection Using Data Mining Techniques">
+
+            <!-- Project Thumbnail -->
+            <div class="project-img-wrap">
+                              <!-- Real image if available -->
+                <img
+                  src="assets/images/project_fraud_detection.jpg"
+                  alt="Screenshot of A Case Study of Financial Fraud Detection Using Data Mining Techniques"
+                  class="project-img-real"
+                  loading="lazy"
+                />
+                          </div><!-- /.project-img-wrap -->
+
+            <!-- Card Body -->
+            <div class="project-body">
+              <div class="project-number">06 / 09</div>
+
+              <h3 class="project-title">A Case Study of Financial Fraud Detection Using Data Mining Techniques</h3>
+              <p class="project-desc">A comprehensive project management plan applying data mining (Random Forests, SVM, Linear/Polynomial Regression) to detect fraud and predict stock market trends.</p>
+
+              <!-- Technology Badges -->
+              <div class="mb-0">
+                                  <span class="tech-badge cyan">
+                    Data Mining                  </span>
+                                  <span class="tech-badge purple">
+                    Predictive Modeling                  </span>
+                                  <span class="tech-badge green">
+                    Financial Analysis                  </span>
+                              </div>
+
+              <!-- Action Buttons -->
+              <div class="project-actions">
+                <a
+                  href="project-detail-6.html"
+                  class="btn-card-primary"
+                  id="viewProject6Btn"
+                  aria-label="View details for A Case Study of Financial Fraud Detection Using Data Mining Techniques"
+                >
+                  <i class="bi bi-eye-fill"></i> View Details
+                </a>
+                <a
+                  href="https://github.com/ayessa"
+                  class="btn-card-outline"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  id="githubProject6Btn"
+                  aria-label="View source code for A Case Study of Financial Fraud Detection Using Data Mining Techniques"
+                  title="View on GitHub"
+                >
+                  <i class="bi bi-github"></i>
+                </a>
+                <a
+                  href="assets/images/project_fraud_detection.jpg"
+                  class="btn-card-outline"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  id="liveProject6Btn"
+                  aria-label="View live demo for A Case Study of Financial Fraud Detection Using Data Mining Techniques"
+                  title="Live Demo"
+                >
+                  <i class="bi bi-box-arrow-up-right"></i>
+                </a>
+              </div>
+
+            </div><!-- /.project-body -->
+          </article>
+        </div><!-- /.col -->
+              <div class="col-md-6 col-lg-4 reveal" id="projectCard-7">
+          <article class="project-card h-100" aria-label="Project: A Critique Paper for the Philippine Statistics Authority (PSA) Online Data Portal">
+
+            <!-- Project Thumbnail -->
+            <div class="project-img-wrap">
+                              <!-- Real image if available -->
+                <img
+                  src="assets/images/project_psa_critique.jpg"
+                  alt="Screenshot of A Critique Paper for the Philippine Statistics Authority (PSA) Online Data Portal"
+                  class="project-img-real"
+                  loading="lazy"
+                />
+                          </div><!-- /.project-img-wrap -->
+
+            <!-- Card Body -->
+            <div class="project-body">
+              <div class="project-number">07 / 09</div>
+
+              <h3 class="project-title">A Critique Paper for the Philippine Statistics Authority (PSA) Online Data Portal</h3>
+              <p class="project-desc">A Human-Computer Interaction critique evaluating the usability, accessibility, and user feedback of the PSA online portal.</p>
+
+              <!-- Technology Badges -->
+              <div class="mb-0">
+                                  <span class="tech-badge blue">
+                    HCI Evaluation                  </span>
+                                  <span class="tech-badge cyan">
+                    Usability Testing                  </span>
+                                  <span class="tech-badge green">
+                    User Survey Analysis                  </span>
+                              </div>
+
+              <!-- Action Buttons -->
+              <div class="project-actions">
+                <a
+                  href="project-detail-7.html"
+                  class="btn-card-primary"
+                  id="viewProject7Btn"
+                  aria-label="View details for A Critique Paper for the Philippine Statistics Authority (PSA) Online Data Portal"
+                >
+                  <i class="bi bi-eye-fill"></i> View Details
+                </a>
+                <a
+                  href="https://github.com/ayessa"
+                  class="btn-card-outline"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  id="githubProject7Btn"
+                  aria-label="View source code for A Critique Paper for the Philippine Statistics Authority (PSA) Online Data Portal"
+                  title="View on GitHub"
+                >
+                  <i class="bi bi-github"></i>
+                </a>
+                <a
+                  href="assets/images/project_psa_critique.jpg"
+                  class="btn-card-outline"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  id="liveProject7Btn"
+                  aria-label="View live demo for A Critique Paper for the Philippine Statistics Authority (PSA) Online Data Portal"
+                  title="Live Demo"
+                >
+                  <i class="bi bi-box-arrow-up-right"></i>
+                </a>
+              </div>
+
+            </div><!-- /.project-body -->
+          </article>
+        </div><!-- /.col -->
+              <div class="col-md-6 col-lg-4 reveal" id="projectCard-8">
+          <article class="project-card h-100" aria-label="Project: Maritime Licensing System for City Agriculture Office in Panabo City">
+
+            <!-- Project Thumbnail -->
+            <div class="project-img-wrap">
+                              <!-- Real image if available -->
+                <img
+                  src="assets/images/project_maritime_capstone.jpg"
+                  alt="Screenshot of Maritime Licensing System for City Agriculture Office in Panabo City"
+                  class="project-img-real"
+                  loading="lazy"
+                />
+                          </div><!-- /.project-img-wrap -->
+
+            <!-- Card Body -->
+            <div class="project-body">
+              <div class="project-number">08 / 09</div>
+
+              <h3 class="project-title">Maritime Licensing System for City Agriculture Office in Panabo City</h3>
+              <p class="project-desc">A capstone project digitizing fishing boat registration and licensing processes for the Panabo City Fisheries Development Center.</p>
+
+              <!-- Technology Badges -->
+              <div class="mb-0">
+                                  <span class="tech-badge blue">
+                    Database Design                  </span>
+                                  <span class="tech-badge orange">
+                    Software Eng                  </span>
+                                  <span class="tech-badge purple">
+                    Compliance Systems                  </span>
+                              </div>
+
+              <!-- Action Buttons -->
+              <div class="project-actions">
+                <a
+                  href="project-detail-8.html"
+                  class="btn-card-primary"
+                  id="viewProject8Btn"
+                  aria-label="View details for Maritime Licensing System for City Agriculture Office in Panabo City"
+                >
+                  <i class="bi bi-eye-fill"></i> View Details
+                </a>
+                <a
+                  href="https://github.com/ayessa"
+                  class="btn-card-outline"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  id="githubProject8Btn"
+                  aria-label="View source code for Maritime Licensing System for City Agriculture Office in Panabo City"
+                  title="View on GitHub"
+                >
+                  <i class="bi bi-github"></i>
+                </a>
+                <a
+                  href="assets/images/project_maritime_capstone.jpg"
+                  class="btn-card-outline"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  id="liveProject8Btn"
+                  aria-label="View live demo for Maritime Licensing System for City Agriculture Office in Panabo City"
+                  title="Live Demo"
+                >
+                  <i class="bi bi-box-arrow-up-right"></i>
+                </a>
+              </div>
+
+            </div><!-- /.project-body -->
+          </article>
+        </div><!-- /.col -->
+              <div class="col-md-6 col-lg-4 reveal" id="projectCard-9">
+          <article class="project-card h-100" aria-label="Project: Maritime Licensing System: Project Management Plan">
+
+            <!-- Project Thumbnail -->
+            <div class="project-img-wrap">
+                              <!-- Real image if available -->
+                <img
+                  src="assets/images/project_maritime_mgmt.jpg"
+                  alt="Screenshot of Maritime Licensing System: Project Management Plan"
+                  class="project-img-real"
+                  loading="lazy"
+                />
+                          </div><!-- /.project-img-wrap -->
+
+            <!-- Card Body -->
+            <div class="project-body">
+              <div class="project-number">09 / 09</div>
+
+              <h3 class="project-title">Maritime Licensing System: Project Management Plan</h3>
+              <p class="project-desc">A detailed project management plan detailing the scope, resource scheduling, regulatory compliance, and risk registers for the Maritime Licensing System.</p>
+
+              <!-- Technology Badges -->
+              <div class="mb-0">
+                                  <span class="tech-badge blue">
+                    Project Management                  </span>
+                                  <span class="tech-badge cyan">
+                    Scope Planning                  </span>
+                                  <span class="tech-badge green">
+                    Risk Assessment                  </span>
+                              </div>
+
+              <!-- Action Buttons -->
+              <div class="project-actions">
+                <a
+                  href="project-detail-9.html"
+                  class="btn-card-primary"
+                  id="viewProject9Btn"
+                  aria-label="View details for Maritime Licensing System: Project Management Plan"
+                >
+                  <i class="bi bi-eye-fill"></i> View Details
+                </a>
+                <a
+                  href="https://github.com/ayessa"
+                  class="btn-card-outline"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  id="githubProject9Btn"
+                  aria-label="View source code for Maritime Licensing System: Project Management Plan"
+                  title="View on GitHub"
+                >
+                  <i class="bi bi-github"></i>
+                </a>
+                <a
+                  href="assets/images/project_maritime_mgmt.jpg"
+                  class="btn-card-outline"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  id="liveProject9Btn"
+                  aria-label="View live demo for Maritime Licensing System: Project Management Plan"
+                  title="Live Demo"
+                >
+                  <i class="bi bi-box-arrow-up-right"></i>
+                </a>
+              </div>
+
+            </div><!-- /.project-body -->
+          </article>
+        </div><!-- /.col -->
+          </div><!-- /.row (projects grid) -->
+
+    <!-- View More CTA -->
+    <div class="text-center mt-5 reveal">
+      <a
+        href="https://github.com/ayessa"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn-outline-custom"
+        id="viewMoreProjectsBtn"
+      >
+        <i class="bi bi-github"></i> See More on GitHub
+      </a>
+    </div>
+
+  </div><!-- /.container -->
+</section>
+<!-- END PROJECTS -->
+
+
+<!-- ══════════════════════════════════════════════════════════
+     SECTION: CERTIFICATIONS
+     ══════════════════════════════════════════════════════════ -->
+<section id="certificates" aria-label="Featured Certifications" style="background: var(--bg-secondary);">
+  <div class="container">
+
+    <!-- Section Header -->
+    <div class="row justify-content-center mb-5">
+      <div class="col-lg-7 text-center">
+        <span class="section-label reveal">// credentials</span>
+        <h2 class="section-title reveal">Featured Certifications</h2>
+        <div class="section-divider mx-auto reveal"></div>
+        <p class="section-desc mx-auto reveal">
+          A collection of certificates earned through academic seminars, data analytics training,
+          and community engagement programs during my college years.
+        </p>
+      </div>
+    </div>
+
+    <!-- Certificates Grid -->
+    <div class="row g-4 justify-content-center">
+              <div class="col-md-6 col-lg-4 reveal" id="certCard-1">
+          <article class="certificate-card h-100" aria-label="Certificate: Python Essentials 1">
+            
+            <!-- Icon/Theme Header -->
+            <div class="cert-header-wrap">
+                              <img
+                  src="assets/images/cert_python.jpg"
+                  alt="Certificate for Python Essentials 1"
+                  class="cert-img-real"
+                  loading="lazy"
+                />
+                          </div>
+
+            <!-- Card Body -->
+            <div class="cert-body">
+              <div class="cert-issuer-wrap">
+                <span class="cert-issuer">Cisco Networking Academy &amp; Python Institute</span>
+                <span class="cert-year">2025</span>
+              </div>
+              
+              <h3 class="cert-title">Python Essentials 1</h3>
+              
+              <!-- Skills tags -->
+              <div class="cert-skills mb-4">
+                                  <span class="skill-badge-sm">
+                    Python 3                  </span>
+                                  <span class="skill-badge-sm">
+                    Computer Programming                  </span>
+                                  <span class="skill-badge-sm">
+                    Algorithms                  </span>
+                                  <span class="skill-badge-sm">
+                    Debugging                  </span>
+                              </div>
+
+              <!-- Verification Link -->
+              <div class="cert-actions mt-auto">
+                <a
+                  href="assets/images/cert_python_achievement.jpg"
+                  class="btn-cert-verify w-100"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  id="verifyCert1Btn"
+                  aria-label="Verify credential for Python Essentials 1"
+                >
+                                      <i class="bi bi-eye-fill me-1"></i> View Certificate
+                                  </a>
+              </div>
+            </div>
+
+          </article>
+        </div>
+              <div class="col-md-6 col-lg-4 reveal" id="certCard-2">
+          <article class="certificate-card h-100" aria-label="Certificate: Startup Sundayag Pitch Festival">
+            
+            <!-- Icon/Theme Header -->
+            <div class="cert-header-wrap">
+                              <img
+                  src="assets/images/cert_sundayag.jpg"
+                  alt="Certificate for Startup Sundayag Pitch Festival"
+                  class="cert-img-real"
+                  loading="lazy"
+                />
+                          </div>
+
+            <!-- Card Body -->
+            <div class="cert-body">
+              <div class="cert-issuer-wrap">
+                <span class="cert-issuer">Davao del Norte State College</span>
+                <span class="cert-year">2024</span>
+              </div>
+              
+              <h3 class="cert-title">Startup Sundayag Pitch Festival</h3>
+              
+              <!-- Skills tags -->
+              <div class="cert-skills mb-4">
+                                  <span class="skill-badge-sm">
+                    Pitching                  </span>
+                                  <span class="skill-badge-sm">
+                    Business Modeling                  </span>
+                                  <span class="skill-badge-sm">
+                    Information Systems                  </span>
+                                  <span class="skill-badge-sm">
+                    Collaboration                  </span>
+                              </div>
+
+              <!-- Verification Link -->
+              <div class="cert-actions mt-auto">
+                <a
+                  href="assets/images/cert_sundayag.jpg"
+                  class="btn-cert-verify w-100"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  id="verifyCert2Btn"
+                  aria-label="Verify credential for Startup Sundayag Pitch Festival"
+                >
+                                      <i class="bi bi-eye-fill me-1"></i> View Certificate
+                                  </a>
+              </div>
+            </div>
+
+          </article>
+        </div>
+              <div class="col-md-6 col-lg-4 reveal" id="certCard-3">
+          <article class="certificate-card h-100" aria-label="Certificate: Pag-hiusa sa Lente Multimedia Festival">
+            
+            <!-- Icon/Theme Header -->
+            <div class="cert-header-wrap">
+                              <img
+                  src="assets/images/cert_multimedia.jpg"
+                  alt="Certificate for Pag-hiusa sa Lente Multimedia Festival"
+                  class="cert-img-real"
+                  loading="lazy"
+                />
+                          </div>
+
+            <!-- Card Body -->
+            <div class="cert-body">
+              <div class="cert-issuer-wrap">
+                <span class="cert-issuer">Davao del Norte State College</span>
+                <span class="cert-year">2022</span>
+              </div>
+              
+              <h3 class="cert-title">Pag-hiusa sa Lente Multimedia Festival</h3>
+              
+              <!-- Skills tags -->
+              <div class="cert-skills mb-4">
+                                  <span class="skill-badge-sm">
+                    Multimedia Production                  </span>
+                                  <span class="skill-badge-sm">
+                    Creative Design                  </span>
+                                  <span class="skill-badge-sm">
+                    Digital Media                  </span>
+                              </div>
+
+              <!-- Verification Link -->
+              <div class="cert-actions mt-auto">
+                <a
+                  href="assets/images/cert_multimedia.jpg"
+                  class="btn-cert-verify w-100"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  id="verifyCert3Btn"
+                  aria-label="Verify credential for Pag-hiusa sa Lente Multimedia Festival"
+                >
+                                      <i class="bi bi-eye-fill me-1"></i> View Certificate
+                                  </a>
+              </div>
+            </div>
+
+          </article>
+        </div>
+              <div class="col-md-6 col-lg-4 reveal" id="certCard-4">
+          <article class="certificate-card h-100" aria-label="Certificate: GCash Forest Tree Planting Certificate">
+            
+            <!-- Icon/Theme Header -->
+            <div class="cert-header-wrap">
+                              <img
+                  src="assets/images/cert_gcash.jpg"
+                  alt="Certificate for GCash Forest Tree Planting Certificate"
+                  class="cert-img-real"
+                  loading="lazy"
+                />
+                          </div>
+
+            <!-- Card Body -->
+            <div class="cert-body">
+              <div class="cert-issuer-wrap">
+                <span class="cert-issuer">GCash / Alipay</span>
+                <span class="cert-year">2026</span>
+              </div>
+              
+              <h3 class="cert-title">GCash Forest Tree Planting Certificate</h3>
+              
+              <!-- Skills tags -->
+              <div class="cert-skills mb-4">
+                                  <span class="skill-badge-sm">
+                    Environmental Stewardship                  </span>
+                                  <span class="skill-badge-sm">
+                    Social Responsibility                  </span>
+                                  <span class="skill-badge-sm">
+                    Community Engagement                  </span>
+                              </div>
+
+              <!-- Verification Link -->
+              <div class="cert-actions mt-auto">
+                <a
+                  href="assets/images/cert_gcash.jpg"
+                  class="btn-cert-verify w-100"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  id="verifyCert4Btn"
+                  aria-label="Verify credential for GCash Forest Tree Planting Certificate"
+                >
+                                      <i class="bi bi-eye-fill me-1"></i> View Certificate
+                                  </a>
+              </div>
+            </div>
+
+          </article>
+        </div>
+          </div>
+
+  </div><!-- /.container -->
+</section>
+<!-- END CERTIFICATIONS -->
+
+
+<!-- ══════════════════════════════════════════════════════════
+     SECTION 4: CONTACT FORM
+     ══════════════════════════════════════════════════════════ -->
+<section id="contact" aria-label="Contact me">
+  <div class="container">
+
+    <!-- Section Header -->
+    <div class="row justify-content-center mb-5">
+      <div class="col-lg-7 text-center">
+        <span class="section-label reveal">// contact</span>
+        <h2 class="section-title reveal">Let's Work Together</h2>
+        <div class="section-divider mx-auto reveal"></div>
+        <p class="section-desc mx-auto reveal">
+          Have a project in mind? Want to collaborate, or just say hi?
+          Drop me a message and I'll get back to you within 24 hours.
+        </p>
+      </div>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- LEFT: Contact Info -->
+      <div class="col-lg-4 reveal">
+        <div class="contact-info-card">
+
+          <h3 style="font-size:1rem;font-weight:700;color:var(--text-primary);margin-bottom:1.5rem;">
+            Contact Information
+          </h3>
+
+                      <div class="contact-info-item">
+              <div class="contact-icon-wrap">
+                <i class="bi bi-envelope-fill text-white"></i>
+              </div>
+              <div>
+                <div class="contact-info-label">Email</div>
+                                  <a href="mailto:egnio.ayessa@dnsc.edu.ph"
+                     class="contact-info-value text-decoration-none"
+                     style="color:var(--text-primary);"
+                  >egnio.ayessa@dnsc.edu.ph</a>
+                              </div>
+            </div>
+                      <div class="contact-info-item">
+              <div class="contact-icon-wrap">
+                <i class="bi bi-telephone-fill text-white"></i>
+              </div>
+              <div>
+                <div class="contact-info-label">Phone</div>
+                                  <a href="tel:+639914894028"
+                     class="contact-info-value text-decoration-none"
+                     style="color:var(--text-primary);"
+                  >09914894028</a>
+                              </div>
+            </div>
+                      <div class="contact-info-item">
+              <div class="contact-icon-wrap">
+                <i class="bi bi-geo-alt-fill text-white"></i>
+              </div>
+              <div>
+                <div class="contact-info-label">Location</div>
+                                  <div class="contact-info-value">Prk. 13 Ilang, Davao City</div>
+                              </div>
+            </div>
+                      <div class="contact-info-item">
+              <div class="contact-icon-wrap">
+                <i class="bi bi-clock-fill text-white"></i>
+              </div>
+              <div>
+                <div class="contact-info-label">Response</div>
+                                  <div class="contact-info-value">Within 24 hours</div>
+                              </div>
+            </div>
+          
+          <!-- Social links repeated in contact -->
+          <div class="mt-4 pt-3" style="border-top:1px solid var(--border-subtle);">
+            <div style="font-size:0.75rem;color:var(--text-muted);font-weight:600;text-transform:uppercase;letter-spacing:1px;margin-bottom:1rem;">Follow Me</div>
+            <div class="d-flex gap-2">
+              <a href="https://github.com/"   target="_blank" rel="noopener" class="social-btn" id="contactGithub"   aria-label="GitHub"><i class="bi bi-github"></i></a>
+              <a href="https://linkedin.com/" target="_blank" rel="noopener" class="social-btn" id="contactLinkedIn" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+              <a href="https://twitter.com/"  target="_blank" rel="noopener" class="social-btn" id="contactTwitter"  aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+              <a href="https://dribbble.com/" target="_blank" rel="noopener" class="social-btn" id="contactDribbble" aria-label="Dribbble"><i class="bi bi-dribbble"></i></a>
+            </div>
+          </div>
+
+        </div><!-- /.contact-info-card -->
+      </div><!-- /.col (info) -->
+
+
+      <!-- RIGHT: Contact Form -->
+      <div class="col-lg-8 reveal">
+        <div class="contact-form-card">
+
+          <!-- Flash messages from contact-handler.php -->
+          
+          <!-- The Contact Form -->
+          <form
+            method="POST"
+            action="contact-handler.php"
+            id="contactForm"
+            novalidate
+            aria-label="Contact form"
+          >
+            <!-- Honeypot anti-spam (hidden from humans) -->
+            <div style="display:none;" aria-hidden="true">
+              <label for="website">Leave this blank</label>
+              <input type="text" name="website" id="website" tabindex="-1" autocomplete="off" />
+            </div>
+
+            <div class="row g-3">
+
+              <!-- Name -->
+              <div class="col-sm-6">
+                <label for="contactName" class="form-label-custom">
+                  Full Name <span style="color:var(--accent-blue);">*</span>
+                </label>
+                <input
+                  type="text"
+                  class="form-control form-control-custom "
+                  id="contactName"
+                  name="name"
+                  placeholder="Ayessa Cruz"
+                  value=""
+                  required
+                  minlength="2"
+                  maxlength="80"
+                  autocomplete="name"
+                />
+                                  <div class="invalid-feedback">Please enter your full name.</div>
+                              </div>
+
+              <!-- Email -->
+              <div class="col-sm-6">
+                <label for="contactEmail" class="form-label-custom">
+                  Email Address <span style="color:var(--accent-blue);">*</span>
+                </label>
+                <input
+                  type="email"
+                  class="form-control form-control-custom "
+                  id="contactEmail"
+                  name="email"
+                  placeholder="you@example.com"
+                  value=""
+                  required
+                  maxlength="254"
+                  autocomplete="email"
+                />
+                                  <div class="invalid-feedback">Please enter a valid email address.</div>
+                              </div>
+
+              <!-- Subject -->
+              <div class="col-12">
+                <label for="contactSubject" class="form-label-custom">
+                  Subject <span style="color:var(--accent-blue);">*</span>
+                </label>
+                <input
+                  type="text"
+                  class="form-control form-control-custom "
+                  id="contactSubject"
+                  name="subject"
+                  placeholder="Project Inquiry / Collaboration / Just Saying Hi…"
+                  value=""
+                  required
+                  maxlength="150"
+                />
+                                  <div class="invalid-feedback">Please provide a subject.</div>
+                              </div>
+
+              <!-- Message -->
+              <div class="col-12">
+                <label for="contactMessage" class="form-label-custom">
+                  Message <span style="color:var(--accent-blue);">*</span>
+                </label>
+                <textarea
+                  class="form-control form-control-custom "
+                  id="contactMessage"
+                  name="message"
+                  rows="5"
+                  placeholder="Tell me about your project, idea, or just drop a hello…"
+                  required
+                  minlength="10"
+                  maxlength="3000"
+                ></textarea>
+                                  <div class="invalid-feedback">Please write a message (at least 10 characters).</div>
+                                <!-- Character counter -->
+                <div style="font-size:0.75rem;color:var(--text-muted);text-align:right;margin-top:0.4rem;" id="charCounter">0 / 3000</div>
+              </div>
+
+              <!-- Submit -->
+              <div class="col-12 d-flex align-items-center gap-3 pt-1">
+                <button
+                  type="submit"
+                  class="btn-primary-custom"
+                  id="contactSubmitBtn"
+                  style="border:none;cursor:pointer;"
+                >
+                  <i class="bi bi-send-fill"></i> Send Message
+                </button>
+                <span style="font-size:0.8rem;color:var(--text-muted);">
+                  <i class="bi bi-shield-lock-fill me-1" style="color:var(--accent-blue);"></i>
+                  Your data is safe and never shared.
+                </span>
+              </div>
+
+            </div><!-- /.row (form fields) -->
+          </form><!-- /#contactForm -->
+
+        </div><!-- /.contact-form-card -->
+      </div><!-- /.col (form) -->
+
+    </div><!-- /.row -->
+  </div><!-- /.container -->
+</section>
+<!-- END CONTACT -->
+
+<!-- Inline script for character counter -->
+<script>
+  (function() {
+    const msg     = document.getElementById('contactMessage');
+    const counter = document.getElementById('charCounter');
+    if (!msg || !counter) return;
+    const update = () => {
+      const len = msg.value.length;
+      counter.textContent = len + ' / 3000';
+      counter.style.color = len > 2800 ? 'var(--accent-purple)' : 'var(--text-muted)';
+    };
+    msg.addEventListener('input', update);
+    update();
+  })();
+</script>
+
+
+<!-- ══════════════════════════════════════════════════════════
+     FOOTER
+     ══════════════════════════════════════════════════════════ -->
+<footer id="pageFooter" aria-label="Site footer">
+  <div class="container">
+    <div class="row align-items-center gy-3">
+
+      <!-- Brand + tagline -->
+      <div class="col-lg-4 text-center text-lg-start">
+        <div class="footer-brand mb-1">My Portfolio</div>
+        <p class="footer-text mb-0">
+          BS Information Systems &mdash; Data Analyst.
+        </p>
+      </div>
+
+      <!-- Social Links -->
+      <div class="col-lg-4 text-center">
+        <a
+          href="https://github.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-btn"
+          id="footerGithub"
+          aria-label="GitHub Profile"
+          title="GitHub"
+        ><i class="bi bi-github"></i></a>
+
+        <a
+          href="https://linkedin.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-btn"
+          id="footerLinkedIn"
+          aria-label="LinkedIn Profile"
+          title="LinkedIn"
+        ><i class="bi bi-linkedin"></i></a>
+
+        <a
+          href="https://twitter.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-btn"
+          id="footerTwitter"
+          aria-label="Twitter / X Profile"
+          title="Twitter / X"
+        ><i class="bi bi-twitter-x"></i></a>
+
+        <a
+          href="mailto:egnio.ayessa@dnsc.edu.ph"
+          class="social-btn"
+          id="footerEmail"
+          aria-label="Send an email"
+          title="Email"
+        ><i class="bi bi-envelope-fill"></i></a>
+
+        <a
+          href="https://dribbble.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-btn"
+          id="footerDribbble"
+          aria-label="Dribbble Profile"
+          title="Dribbble"
+        ><i class="bi bi-dribbble"></i></a>
+      </div>
+
+      <!-- Nav links + copyright -->
+      <div class="col-lg-4 text-center text-lg-end">
+        <div class="footer-links mb-2">
+          <a href="index.php#hero"     id="footerNavHome">Home</a>
+          <a href="index.php#about"    id="footerNavAbout">About</a>
+          <a href="index.php#projects" id="footerNavProjects">Projects</a>
+          <a href="index.php#contact"  id="footerNavContact">Contact</a>
+        </div>
+        <p class="footer-text mb-0">
+          &copy; 2026 Ayessa C. Egnio &mdash; All rights reserved.
+        </p>
+      </div>
+
+    </div><!-- /.row -->
+  </div><!-- /.container -->
+</footer>
+<!-- END FOOTER -->
+
+<!-- ══════════════════════════════════════════════════════════
+     SCRIPTS
+     Bootstrap 5.3 JS Bundle (Popper included) via CDN
+     + Custom main.js
+     ══════════════════════════════════════════════════════════ -->
+
+<!-- Bootstrap 5.3 JS Bundle -->
+<script
+  src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+  integrity="sha384-YvpcrYf0tY3lHB60NNkmXc4s9bIOgUxi8T/jzmRXBqeA7tL4nH00tJgB4tXMvCT"
+  crossorigin="anonymous"
+  defer
+></script>
+
+<!-- Custom Scripts -->
+<script src="assets/js/main.js" defer></script>
+
+</body>
+</html>
+
+

@@ -1,0 +1,592 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- ── SEO Meta Tags ──────────────────────────────────── -->
+  <title>A Critique Paper for the Philippine Statistics Authority (PSA) Online Data Portal — Ayessa Cruz Portfolio</title>
+  <meta name="description" content="A Human-Computer Interaction critique evaluating the usability, accessibility, and user feedback of the PSA online portal." />
+  <meta name="author"      content="Ayessa C. Egnio" />
+  <meta name="keywords"    content="Ayessa Egnio, data analyst, information systems, DNSC, portfolio, Davao, data visualization, Power BI, Excel" />
+  <meta name="robots"      content="index, follow" />
+
+  <!-- ── Open Graph / Social Preview ───────────────────── -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:title"       content="A Critique Paper for the Philippine Statistics Authority (PSA) Online Data Portal — Ayessa Cruz Portfolio" />
+  <meta property="og:description" content="A Human-Computer Interaction critique evaluating the usability, accessibility, and user feedback of the PSA online portal." />
+  <meta property="og:image"       content="assets/images/profile_avatar.jpg" />
+  <meta property="og:url"         content="http://localhost:8000" />
+
+  <!-- ── Favicon (SVG inline emoji fallback) ───────────── -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+
+  <!-- ── Google Fonts ───────────────────────────────────── -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- ── Bootstrap 5.3 CSS (CDN) ───────────────────────── -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous"
+  />
+
+  <!-- ── Bootstrap Icons (CDN) ─────────────────────────── -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+  />
+
+  <!-- ── Custom Stylesheet ──────────────────────────────── -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════════════════
+     NAVIGATION BAR
+     Glassmorphism sticky navbar with brand, nav links, resume CTA
+     ══════════════════════════════════════════════════════════ -->
+<nav class="navbar navbar-expand-lg fixed-top" id="mainNav" aria-label="Main navigation">
+  <div class="container">
+
+    <!-- Brand / Logo -->
+    <a class="navbar-brand" href="index.html" id="navBrand">
+      My Portfolio
+    </a>
+
+    <!-- Mobile Toggle -->
+    <button
+      class="navbar-toggler border-0"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarContent"
+      aria-controls="navbarContent"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+      id="navToggleBtn"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Nav Links -->
+    <div class="collapse navbar-collapse justify-content-end" id="navbarContent">
+      <ul class="navbar-nav align-items-lg-center gap-lg-1 me-lg-3 py-2 py-lg-0">
+        <li class="nav-item">
+          <a
+            class="nav-link "
+            href="index.php#hero"
+            id="navHome"
+            aria-current="false"
+          >Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="index.php#about" id="navAbout">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="index.php#projects" id="navProjects">Projects</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="index.php#certificates" id="navCertificates">Certifications</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="index.php#contact" id="navContact">Contact</a>
+        </li>
+      </ul>
+
+      <!-- Resume Download CTA -->
+      <a
+        class="nav-link btn-resume ms-lg-2"
+        href="assets/Ayessa_C_Egnio_Resume.jpg"
+        download="Ayessa_C_Egnio_Resume.jpg"
+        target="_blank"
+        id="navResumeBtn"
+        role="button"
+        aria-label="Download resume"
+      >
+        <i class="bi bi-download me-1"></i> Resume
+      </a>
+    </div><!-- /.navbar-collapse -->
+
+  </div><!-- /.container -->
+</nav>
+<!-- END NAVIGATION -->
+
+<!-- ══════════════════════════════════════════════════════════
+     DETAIL HERO SECTION
+     ══════════════════════════════════════════════════════════ -->
+<section class="detail-hero" aria-label="Project hero: A Critique Paper for the Philippine Statistics Authority (PSA) Online Data Portal">
+  <div class="container">
+
+    <!-- Back Navigation -->
+    <a href="index.php#projects" class="btn-back" id="backToPortfolioBtn">
+      <i class="bi bi-arrow-left-circle-fill"></i>
+      Back to Portfolio
+    </a>
+
+    <div class="row align-items-center g-5">
+
+      <!-- Left: Project Info -->
+      <div class="col-lg-6">
+
+        <!-- Category + Year Badge -->
+        <div class="d-flex align-items-center gap-2 mb-3">
+          <span class="tech-badge purple" style="font-size:0.75rem;padding:0.3rem 0.8rem;">
+            <i class="bi bi-tag-fill me-1"></i>Human-Computer Interaction          </span>
+          <span class="tech-badge cyan" style="font-size:0.75rem;padding:0.3rem 0.8rem;">
+            <i class="bi bi-calendar3 me-1"></i>2024          </span>
+        </div>
+
+        <h1 class="section-title mb-3" style="font-size:clamp(1.6rem,4vw,2.4rem);">
+          A Critique Paper for the Philippine Statistics Authority (PSA) Online Data Portal        </h1>
+
+        <p style="color:var(--text-secondary);font-size:1rem;line-height:1.8;margin-bottom:2rem;">
+          This critique paper evaluates the Philippine Statistics Authority (PSA) online portal under Human-Computer Interaction (HCI) standards. It leverages Nielsen's usability heuristics and analyzes survey data collected from active portal users to map usability barriers, proposing concrete layout and navigational fixes.        </p>
+
+        <!-- Project Meta Grid -->
+        <div class="row g-3 mb-3">
+                      <div class="col-12 col-sm-6">
+              <div style="background:var(--bg-card);border:1px solid var(--border-subtle);border-radius:var(--radius-sm);padding:0.9rem 1rem;">
+                <div style="font-size:0.7rem;text-transform:uppercase;letter-spacing:1px;color:var(--text-muted);font-weight:600;margin-bottom:0.3rem;">
+                  <i class="bi bi-person-fill me-1" style="color:var(--accent-blue);"></i>Role                </div>
+                <div style="font-size:0.9rem;color:var(--text-primary);font-weight:600;">HCI Researcher</div>
+              </div>
+            </div>
+                      <div class="col-12 col-sm-6">
+              <div style="background:var(--bg-card);border:1px solid var(--border-subtle);border-radius:var(--radius-sm);padding:0.9rem 1rem;">
+                <div style="font-size:0.7rem;text-transform:uppercase;letter-spacing:1px;color:var(--text-muted);font-weight:600;margin-bottom:0.3rem;">
+                  <i class="bi bi-calendar-week me-1" style="color:var(--accent-blue);"></i>Duration                </div>
+                <div style="font-size:0.9rem;color:var(--text-primary);font-weight:600;">2 months</div>
+              </div>
+            </div>
+                      <div class="col-12 col-sm-6">
+              <div style="background:var(--bg-card);border:1px solid var(--border-subtle);border-radius:var(--radius-sm);padding:0.9rem 1rem;">
+                <div style="font-size:0.7rem;text-transform:uppercase;letter-spacing:1px;color:var(--text-muted);font-weight:600;margin-bottom:0.3rem;">
+                  <i class="bi bi-folder-fill me-1" style="color:var(--accent-blue);"></i>Category                </div>
+                <div style="font-size:0.9rem;color:var(--text-primary);font-weight:600;">Human-Computer Interaction</div>
+              </div>
+            </div>
+                      <div class="col-12 col-sm-6">
+              <div style="background:var(--bg-card);border:1px solid var(--border-subtle);border-radius:var(--radius-sm);padding:0.9rem 1rem;">
+                <div style="font-size:0.7rem;text-transform:uppercase;letter-spacing:1px;color:var(--text-muted);font-weight:600;margin-bottom:0.3rem;">
+                  <i class="bi bi-calendar3 me-1" style="color:var(--accent-blue);"></i>Year                </div>
+                <div style="font-size:0.9rem;color:var(--text-primary);font-weight:600;">2024</div>
+              </div>
+            </div>
+                  </div>
+
+        <!-- CTA Buttons -->
+        <div class="d-flex flex-wrap gap-3 mt-4">
+          <a
+            href="assets/images/project_psa_critique.jpg"
+            class="btn-primary-custom"
+            target="_blank"
+            rel="noopener noreferrer"
+            id="detailLiveDemoBtn"
+          >
+            <i class="bi bi-box-arrow-up-right"></i> Live Demo
+          </a>
+          <a
+            href="https://github.com/ayessa"
+            class="btn-outline-custom"
+            target="_blank"
+            rel="noopener noreferrer"
+            id="detailGithubBtn"
+          >
+            <i class="bi bi-github"></i> View Source
+          </a>
+        </div>
+
+      </div><!-- /.col (info) -->
+
+      <!-- Right: Project Thumbnail -->
+      <div class="col-lg-6">
+        <div class="detail-img-wrap">
+                      <img
+              src="assets/images/project_psa_critique.jpg"
+              alt="Screenshot of A Critique Paper for the Philippine Statistics Authority (PSA) Online Data Portal"
+              class="img-fluid w-100"
+              style="display:block;"
+              loading="eager"
+            />
+                  </div>
+      </div><!-- /.col (image) -->
+
+    </div><!-- /.row -->
+  </div><!-- /.container -->
+</section>
+<!-- END DETAIL HERO -->
+
+
+<!-- ══════════════════════════════════════════════════════════
+     DETAIL CONTENT SECTION
+     ══════════════════════════════════════════════════════════ -->
+<section class="detail-section" aria-label="Project details" style="background:var(--bg-secondary);">
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- LEFT: Key Highlights -->
+      <div class="col-lg-7">
+
+        <!-- Key Highlights -->
+        <div class="detail-card reveal">
+          <div class="detail-card-title">
+            <i class="bi bi-stars me-2" style="color:var(--accent-blue);"></i>Key Highlights
+          </div>
+          <ul class="list-unstyled mb-0">
+                          <li class="d-flex align-items-start gap-3 mb-3 pb-3"
+                  style="border-bottom:1px solid var(--border-subtle);">
+                <span style="
+                  width:24px;height:24px;
+                  border-radius:50%;
+                  background:var(--accent-gradient);
+                  display:flex;align-items:center;justify-content:center;
+                  flex-shrink:0;
+                  font-size:0.7rem;font-weight:700;color:#fff;
+                  margin-top:2px;
+                ">
+                  01                </span>
+                <span style="color:var(--text-secondary);font-size:0.92rem;line-height:1.65;">
+                  Evaluated the PSA online platform using Nielsen's heuristics and accessibility standards                </span>
+              </li>
+                          <li class="d-flex align-items-start gap-3 mb-3 pb-3"
+                  style="border-bottom:1px solid var(--border-subtle);">
+                <span style="
+                  width:24px;height:24px;
+                  border-radius:50%;
+                  background:var(--accent-gradient);
+                  display:flex;align-items:center;justify-content:center;
+                  flex-shrink:0;
+                  font-size:0.7rem;font-weight:700;color:#fff;
+                  margin-top:2px;
+                ">
+                  02                </span>
+                <span style="color:var(--text-secondary);font-size:0.92rem;line-height:1.65;">
+                  Conducted a user feedback survey on PSA portal usability among students and researchers                </span>
+              </li>
+                          <li class="d-flex align-items-start gap-3 mb-3 pb-3"
+                  style="border-bottom:1px solid var(--border-subtle);">
+                <span style="
+                  width:24px;height:24px;
+                  border-radius:50%;
+                  background:var(--accent-gradient);
+                  display:flex;align-items:center;justify-content:center;
+                  flex-shrink:0;
+                  font-size:0.7rem;font-weight:700;color:#fff;
+                  margin-top:2px;
+                ">
+                  03                </span>
+                <span style="color:var(--text-secondary);font-size:0.92rem;line-height:1.65;">
+                  Analyzed survey responses and mapped data points on a visual Likert scale graph                </span>
+              </li>
+                          <li class="d-flex align-items-start gap-3 mb-3 "
+                  style="">
+                <span style="
+                  width:24px;height:24px;
+                  border-radius:50%;
+                  background:var(--accent-gradient);
+                  display:flex;align-items:center;justify-content:center;
+                  flex-shrink:0;
+                  font-size:0.7rem;font-weight:700;color:#fff;
+                  margin-top:2px;
+                ">
+                  04                </span>
+                <span style="color:var(--text-secondary);font-size:0.92rem;line-height:1.65;">
+                  Proposed design enhancements targeting navigation clarity, error recovery, and search functionality                </span>
+              </li>
+                      </ul>
+        </div>
+
+        <!-- Challenges & Solutions -->
+        <div class="detail-card reveal">
+          <div class="detail-card-title">
+            <i class="bi bi-puzzle-fill me-2" style="color:var(--accent-purple);"></i>Challenges & Solutions
+          </div>
+          <div style="
+            background:rgba(168,85,247,0.06);
+            border:1px solid rgba(168,85,247,0.2);
+            border-radius:var(--radius-sm);
+            padding:1.2rem 1.4rem;
+          ">
+            <p style="color:var(--text-secondary);font-size:0.92rem;line-height:1.75;margin:0;">
+              Extracting actionable design critique from generic user comments. I applied affinity mapping to categorize feedback into structural, visual, and performance issues, which made the recommendations clear and actionable.            </p>
+          </div>
+        </div>
+
+      </div><!-- /.col (highlights) -->
+
+      <!-- RIGHT: Sidebar info -->
+      <div class="col-lg-5">
+
+        <!-- Technologies Used -->
+        <div class="detail-card reveal">
+          <div class="detail-card-title">
+            <i class="bi bi-code-slash me-2" style="color:var(--accent-cyan);"></i>Technologies Used
+          </div>
+          <div class="d-flex flex-wrap gap-2">
+                          <span class="tech-badge blue"
+                    style="font-size:0.82rem;padding:0.4rem 0.85rem;">
+                HCI Evaluation              </span>
+                          <span class="tech-badge cyan"
+                    style="font-size:0.82rem;padding:0.4rem 0.85rem;">
+                Usability Testing              </span>
+                          <span class="tech-badge green"
+                    style="font-size:0.82rem;padding:0.4rem 0.85rem;">
+                User Survey Analysis              </span>
+                      </div>
+        </div>
+
+        <!-- Project Links -->
+        <div class="detail-card reveal">
+          <div class="detail-card-title">
+            <i class="bi bi-link-45deg me-2" style="color:var(--accent-blue);"></i>Project Links
+          </div>
+          <div class="d-flex flex-column gap-2">
+            <a
+              href="assets/images/project_psa_critique.jpg"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="d-flex align-items-center gap-3 text-decoration-none p-3"
+              style="background:rgba(79,142,247,0.07);border:1px solid var(--border-accent);border-radius:var(--radius-sm);transition:all 0.2s;"
+              id="detailSidebarLiveBtn"
+              onmouseover="this.style.background='rgba(79,142,247,0.14)'"
+              onmouseout="this.style.background='rgba(79,142,247,0.07)'"
+            >
+              <span style="width:36px;height:36px;background:var(--accent-gradient);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                <i class="bi bi-globe2 text-white"></i>
+              </span>
+              <div>
+                <div style="font-size:0.82rem;font-weight:600;color:var(--text-primary);">Live Demo</div>
+                <div style="font-size:0.73rem;color:var(--text-muted);font-family:var(--font-code);">View running application</div>
+              </div>
+              <i class="bi bi-arrow-right ms-auto" style="color:var(--accent-blue);"></i>
+            </a>
+
+            <a
+              href="https://github.com/ayessa"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="d-flex align-items-center gap-3 text-decoration-none p-3"
+              style="background:rgba(219,39,119,0.03);border:1px solid var(--border-subtle);border-radius:var(--radius-sm);transition:all 0.2s;"
+              id="detailSidebarGithubBtn"
+              onmouseover="this.style.background='rgba(219,39,119,0.06)'"
+              onmouseout="this.style.background='rgba(219,39,119,0.03)'"
+            >
+              <span style="width:36px;height:36px;background:rgba(219,39,119,0.08);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                <i class="bi bi-github" style="color:var(--text-primary);"></i>
+              </span>
+              <div>
+                <div style="font-size:0.82rem;font-weight:600;color:var(--text-primary);">GitHub Repository</div>
+                <div style="font-size:0.73rem;color:var(--text-muted);font-family:var(--font-code);">Browse source code</div>
+              </div>
+              <i class="bi bi-arrow-right ms-auto" style="color:var(--text-muted);"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Share Project -->
+        <div class="detail-card reveal">
+          <div class="detail-card-title">
+            <i class="bi bi-share-fill me-2" style="color:var(--accent-blue);"></i>Share This Project
+          </div>
+          <div class="d-flex gap-2">
+                          <a
+                href="https://twitter.com/intent/tweet?text=A+Critique+Paper+for+the+Philippine+Statistics+Authority+%28PSA%29+Online+Data+Portal+%E2%80%94+A+project+by+Ayessa+Cruz&url=http%3A%2F%2Flocalhost%3A8000%2Fproject-detail.php%3Fid%3D7"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-btn"
+                aria-label="Share on X (Twitter)"
+                title="Share on X (Twitter)"
+              ><i class="bi bi-twitter-x"></i></a>
+                          <a
+                href="https://linkedin.com/sharing/share-offsite/?url=http%3A%2F%2Flocalhost%3A8000%2Fproject-detail.php%3Fid%3D7"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-btn"
+                aria-label="Share on LinkedIn"
+                title="Share on LinkedIn"
+              ><i class="bi bi-linkedin"></i></a>
+                          <a
+                href="https://facebook.com/sharer/sharer.php?u=http%3A%2F%2Flocalhost%3A8000%2Fproject-detail.php%3Fid%3D7"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-btn"
+                aria-label="Share on Facebook"
+                title="Share on Facebook"
+              ><i class="bi bi-facebook"></i></a>
+                      </div>
+        </div>
+
+      </div><!-- /.col (sidebar) -->
+
+    </div><!-- /.row (detail content) -->
+  </div><!-- /.container -->
+</section>
+<!-- END DETAIL CONTENT -->
+
+
+<!-- ══════════════════════════════════════════════════════════
+     PROJECT NAVIGATION — Previous / Next
+     ══════════════════════════════════════════════════════════ -->
+<section aria-label="Navigate to other projects" style="background:var(--bg-primary);padding:3rem 0;">
+  <div class="container">
+    <div class="row g-3">
+
+      <!-- Previous -->
+      <div class="col-md-6 col-12">
+                  <a
+            href="project-detail-6.html"
+            class="d-flex align-items-center gap-3 text-decoration-none p-4"
+            style="background:var(--bg-card);border:1px solid var(--border-subtle);border-radius:var(--radius-md);transition:all 0.3s;height:100%;"
+            id="prevProjectBtn"
+            onmouseover="this.style.borderColor='var(--border-accent)';this.style.transform='translateX(-4px)';"
+            onmouseout="this.style.borderColor='var(--border-subtle)';this.style.transform='';"
+          >
+            <i class="bi bi-arrow-left-circle-fill fs-3" style="color:var(--accent-blue);flex-shrink:0;"></i>
+            <div>
+              <div style="font-size:0.72rem;text-transform:uppercase;letter-spacing:1px;color:var(--text-muted);font-weight:600;">Previous</div>
+              <div style="font-size:0.9rem;font-weight:600;color:var(--text-primary);margin-top:0.2rem;">A Case Study of Financial Fraud Detection Using Data Mining Techniques</div>
+            </div>
+          </a>
+              </div>
+
+      <!-- Next -->
+      <div class="col-md-6 col-12">
+                  <a
+            href="project-detail-8.html"
+            class="d-flex align-items-center justify-content-end gap-3 text-decoration-none p-4"
+            style="background:var(--bg-card);border:1px solid var(--border-subtle);border-radius:var(--radius-md);transition:all 0.3s;height:100%;"
+            id="nextProjectBtn"
+            onmouseover="this.style.borderColor='var(--border-accent)';this.style.transform='translateX(4px)';"
+            onmouseout="this.style.borderColor='var(--border-subtle)';this.style.transform='';"
+          >
+            <div class="text-end">
+              <div style="font-size:0.72rem;text-transform:uppercase;letter-spacing:1px;color:var(--text-muted);font-weight:600;">Next</div>
+              <div style="font-size:0.9rem;font-weight:600;color:var(--text-primary);margin-top:0.2rem;">Maritime Licensing System for City Agriculture Office in Panabo City</div>
+            </div>
+            <i class="bi bi-arrow-right-circle-fill fs-3" style="color:var(--accent-blue);flex-shrink:0;"></i>
+          </a>
+              </div>
+
+    </div><!-- /.row -->
+
+    <!-- Back to all projects -->
+    <div class="text-center mt-4">
+      <a href="index.php#projects" class="btn-outline-custom" id="backToAllProjectsBtn">
+        <i class="bi bi-grid-3x3-gap-fill"></i> View All Projects
+      </a>
+    </div>
+
+  </div><!-- /.container -->
+</section>
+<!-- END PROJECT NAVIGATION -->
+
+
+<!-- ══════════════════════════════════════════════════════════
+     FOOTER
+     ══════════════════════════════════════════════════════════ -->
+<footer id="pageFooter" aria-label="Site footer">
+  <div class="container">
+    <div class="row align-items-center gy-3">
+
+      <!-- Brand + tagline -->
+      <div class="col-lg-4 text-center text-lg-start">
+        <div class="footer-brand mb-1">My Portfolio</div>
+        <p class="footer-text mb-0">
+          BS Information Systems &mdash; Data Analyst.
+        </p>
+      </div>
+
+      <!-- Social Links -->
+      <div class="col-lg-4 text-center">
+        <a
+          href="https://github.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-btn"
+          id="footerGithub"
+          aria-label="GitHub Profile"
+          title="GitHub"
+        ><i class="bi bi-github"></i></a>
+
+        <a
+          href="https://linkedin.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-btn"
+          id="footerLinkedIn"
+          aria-label="LinkedIn Profile"
+          title="LinkedIn"
+        ><i class="bi bi-linkedin"></i></a>
+
+        <a
+          href="https://twitter.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-btn"
+          id="footerTwitter"
+          aria-label="Twitter / X Profile"
+          title="Twitter / X"
+        ><i class="bi bi-twitter-x"></i></a>
+
+        <a
+          href="mailto:egnio.ayessa@dnsc.edu.ph"
+          class="social-btn"
+          id="footerEmail"
+          aria-label="Send an email"
+          title="Email"
+        ><i class="bi bi-envelope-fill"></i></a>
+
+        <a
+          href="https://dribbble.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-btn"
+          id="footerDribbble"
+          aria-label="Dribbble Profile"
+          title="Dribbble"
+        ><i class="bi bi-dribbble"></i></a>
+      </div>
+
+      <!-- Nav links + copyright -->
+      <div class="col-lg-4 text-center text-lg-end">
+        <div class="footer-links mb-2">
+          <a href="index.php#hero"     id="footerNavHome">Home</a>
+          <a href="index.php#about"    id="footerNavAbout">About</a>
+          <a href="index.php#projects" id="footerNavProjects">Projects</a>
+          <a href="index.php#contact"  id="footerNavContact">Contact</a>
+        </div>
+        <p class="footer-text mb-0">
+          &copy; 2026 Ayessa C. Egnio &mdash; All rights reserved.
+        </p>
+      </div>
+
+    </div><!-- /.row -->
+  </div><!-- /.container -->
+</footer>
+<!-- END FOOTER -->
+
+<!-- ══════════════════════════════════════════════════════════
+     SCRIPTS
+     Bootstrap 5.3 JS Bundle (Popper included) via CDN
+     + Custom main.js
+     ══════════════════════════════════════════════════════════ -->
+
+<!-- Bootstrap 5.3 JS Bundle -->
+<script
+  src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+  integrity="sha384-YvpcrYf0tY3lHB60NNkmXc4s9bIOgUxi8T/jzmRXBqeA7tL4nH00tJgB4tXMvCT"
+  crossorigin="anonymous"
+  defer
+></script>
+
+<!-- Custom Scripts -->
+<script src="assets/js/main.js" defer></script>
+
+</body>
+</html>
+
+
