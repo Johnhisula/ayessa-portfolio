@@ -1,0 +1,13 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment / secrets
+.env
+*.env
+
+# Logs
+*.log
+
+# Railway / Nixpacks cache
+.nixpacks/
